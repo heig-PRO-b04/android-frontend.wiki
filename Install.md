@@ -19,3 +19,4 @@ En cas de téléchargement de l'archive, l'extraire et passer à l'instruction s
 3. S'assurer d'être en mode ProductionAPIRelease.
 4. Conncter son appareil mobile à la machine.
 5. Faire tourner le projet sous AndroidStudio.
+6. Une fois que AndroidStudio a fini son travail, il suffit de trouver et d'ouvrir l'application RockinApp sur le mobile.
