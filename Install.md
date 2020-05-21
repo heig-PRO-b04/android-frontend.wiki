@@ -6,7 +6,7 @@ La seconde est de l'installer depuis le repo git.
 
 ## GooglePlay
 Notre application peut être trouvée sur le Google Play Store sous le nom :
-[Rockin App - Live polls for conferences & schools](https://play.google.com/apps/publish/?account=5930974055169573023#AppDashboardPlace:p=ch.heigvd.pro.b04.android&appid=4975681307048910832).
+[Rockin App - Live polls for conferences & schools](https://play.google.com/store/apps/details?id=ch.heigvd.pro.b04.android).
 Clicker sur *Installer* puis *Ouvrir* afin d'utiliser l'application.
 
 ## Git

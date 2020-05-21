@@ -17,8 +17,7 @@ Ce paquet contient toutes les classes que l'application récupère depuis le bac
 6. **Token** : le token obtenu si le SessionCode est correct. Permet de se connecter à un poll.
 
 ## Home
-
-
+Ce paquet contient toutes les classes permettant de modéliser l'activité "Home". Cette activité permettra de demander à l'utilisateur 
 
 ## Network
 
